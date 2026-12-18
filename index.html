@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealWeather</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzYTdiZDUiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2ZjZTM4YSIvPjxwYXRoIGQ9Ik0xNyA1MGExMCAxMCAwIDAxMC0yMCAxNCAxNCAwIDAxMjYgMyA5IDkgMCAwMS0xIDE3eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPgo=">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="panel">
+    <header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzYTdiZDUiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2ZjZTM4YSIvPjxwYXRoIGQ9Ik0xNyA1MGExMCAxMCAwIDAxMC0yMCAxNCAxNCAwIDAxMjYgMyA5IDkgMCAwMS0xIDE3eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPgo=" alt=""><span>RealWeather</span><button type="button" id="clear" aria-label="Clear">×</button></header>
+    <form id="form">
+      <h1>RealWeather</h1>
+      <input id="city" placeholder="Enter City Name" aria-label="City name" required>
+      <div class="themes">
+        <label><input type="radio" name="theme" value="classic" checked>Classic</label>
+        <label><input type="radio" name="theme" value="light">Light</label>
+        <label><input type="radio" name="theme" value="dark">Dark</label>
+      </div>
+      <button id="find">FIND</button>
+      <p class="hint">Hold FIND to see your cities</p>
+      <div id="saved" hidden>
+        <ul id="list"></ul>
+        <button type="button" id="add">+ Add city from the field</button>
+      </div>
+      <p id="msg" role="status"></p>
+    </form>
+  </section>
+  <article id="card" class="card classic" hidden>
+    <i class="sun"></i>
+    <div class="temp"><b id="temp"></b><span>°<br>C</span></div>
+    <div class="info">
+      <strong id="date"></strong>
+      <p>📍 <span id="place"></span></p>
+      <p class="sky"><span id="icon"></span> <span id="sky"></span></p>
+    </div>
+  </article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
